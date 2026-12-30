@@ -1,0 +1,41 @@
+.fa-chart-simple {
+    font-size: 4rem;
+}
+
+.aux-title-container {
+    display: flex;
+    align-items: center;
+}
+
+.aux-header-title {
+    font-size: 4rem;
+    margin: 1rem;
+}
+
+.aux-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.aux-header-links {
+    display: flex;
+    align-items: center;
+}
+
+.fa-circle-user {
+    font-size: 2rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    color: #9b27e8;
+}
+
+.fa-gear {
+    font-size: 2rem;
+    margin-left: 1rem;
+    color: #9b27e8;
+}
+
+.fa-shuffle {
+    font-size: 2rem;
+    color: #9b27e8;
+}
