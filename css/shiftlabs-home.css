@@ -1,0 +1,28 @@
+.card-link {
+    background-color: #181717;
+    border-radius: 30px;
+    width: 20vw;
+    height: 20vh;
+    padding: 1rem;
+    border: 1px solid white;
+}
+
+.card-link:hover {
+    cursor: pointer;
+    border: 1px solid #9b27e8;
+    transition: 0.5s;
+}
+
+.card-link-link {
+    text-decoration: none;
+    color: #9b27e8;
+}
+
+.card-link-title {
+    font-size: 4vh;
+}
+
+.card-link-discription {
+    font-size: 1.2rem;
+    color: rgb(129, 115, 115);
+}
